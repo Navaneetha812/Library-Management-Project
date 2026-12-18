@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">📚 BookNest</div>
+        <p>Your personal online library</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Discover Your Next Favourite Book</h1>
+            <p>Explore books, learn new ideas and enjoy reading.</p>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search by book name or author...">
+                <button id="searchBtn">Search</button>
+                <button id="showAllBtn" class="show-all-btn">Show All</button>
+            </div>
+        </section>
+
+        <section class="library-section">
+            <h2 id="sectionTitle">Popular Books</h2>
+            <div id="booksContainer" class="books-container"></div>
+        </section>
+
+        <section id="detailsSection" class="details-section" hidden>
+            <div id="detailsContent"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 BookNest Library. Read, Learn and Grow.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
